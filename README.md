@@ -24,6 +24,16 @@
   <a href="#build-from-source">Build from source</a>
 </p>
 
+<p align="center">
+  <a href="https://ko-fi.com/X8K126YVER">
+    <img height="42" src="https://storage.ko-fi.com/cdn/kofi2.png?v=3" alt="Buy me a coffee on Ko-fi" />
+  </a>
+</p>
+
+<p align="center">
+  <sub><em>If LocalAndroidStore helps you install releases with confidence, a coffee helps me keep its verification paths tested and maintained.</em></sub>
+</p>
+
 ![LocalAndroidStore product overview](docs/assets/hero.png)
 
 LocalAndroidStore is for people who publish Android apps outside a public store. Point it at GitHub owners or fingerprint-pinned F-Droid repositories. It finds installable releases, remembers what is on the device, and makes every install pass the same package and publisher checks.
